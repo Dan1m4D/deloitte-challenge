@@ -1,0 +1,22 @@
+faiss - cpu
+PyPDF2
+python - dotenv
+html2text
+python - docx
+python - pptx
+
+# Core llama-index package - provides RAG orchestration and node parsers
+llama - index
+
+# OpenAI integration - compatible with llama-index 0.11.23
+openai
+httpx
+
+# Optional: Gradio web interface
+# Uncomment to enable the web UI (gradio_app.py)
+gradio
+
+# Optional: Advanced chunking with Azure OpenAI embeddings
+# Uncomment if you want to use SemanticSplitterNodeParser
+# Note: This will upgrade llama-index-core to 0.14.7
+# llama-index-embeddings-azure-openai
